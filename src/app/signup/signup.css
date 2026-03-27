@@ -1,0 +1,259 @@
+.signup-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: radial-gradient(circle at 0% 0%, rgba(16, 185, 129, 0.05) 0%, transparent 40%);
+}
+
+.signup-container {
+  display: flex;
+  width: 100%;
+  max-width: 1000px;
+  min-height: 600px;
+  border-radius: 2rem !important;
+  overflow: hidden;
+  box-shadow: 0 40px 80px -20px rgba(0,0,0,0.4);
+}
+
+.signup-sidebar {
+  width: 35%;
+  background: rgba(24, 24, 27, 0.4);
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--card-border);
+}
+
+.logo-small {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-bottom: 4rem;
+}
+
+.step-indicator {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  opacity: 0.4;
+  transition: opacity 0.3s ease;
+}
+
+.step-item.active {
+  opacity: 1;
+}
+
+.step-number {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--card-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.step-item.active .step-number {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+}
+
+.sidebar-quote {
+  margin-top: auto;
+  padding: 1.5rem;
+  background: rgba(245, 158, 11, 0.05);
+  border-radius: 1rem;
+  text-align: center;
+}
+
+.sidebar-quote p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 1rem;
+  font-style: italic;
+}
+
+.signup-content {
+  flex: 1;
+  background: rgba(24, 24, 27, 0.2);
+  padding: 4rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.step-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.step-content h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.step-content .muted {
+  margin-bottom: 2.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+input[type="email"],
+input[type="password"] {
+  background: rgba(39, 39, 42, 0.5);
+  border: 1px solid var(--card-border);
+  padding: 0.8rem 1rem;
+  border-radius: 0.75rem;
+  color: white;
+  font-family: inherit;
+  transition: border-color 0.2s ease;
+}
+
+input:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+.full-width { width: 100%; justify-content: center; }
+
+.plan-selection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.plan-card {
+  padding: 2rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  border-width: 2px !important;
+}
+
+.plan-card:hover {
+  border-color: var(--primary);
+}
+
+.plan-card.selected {
+  border-color: var(--primary) !important;
+  background: rgba(16, 185, 129, 0.05);
+}
+
+.plan-info h4 {
+  font-size: 1.25rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.price {
+  font-size: 1.75rem;
+  font-weight: 800;
+}
+
+.savings {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--primary);
+  font-weight: 700;
+  margin-top: 0.5rem;
+}
+
+.charity-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  max-height: 250px;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.charity-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.charity-list::-webkit-scrollbar-thumb {
+  background: var(--card-border);
+  border-radius: 99px;
+}
+
+.charity-item {
+  padding: 1rem;
+  display: flex;
+  gap: 1rem;
+  cursor: pointer;
+  border-width: 1px !important;
+}
+
+.charity-item.selected {
+  border-color: var(--primary) !important;
+  background: rgba(16, 185, 129, 0.05);
+}
+
+.charity-item h5 { font-size: 1rem; margin-bottom: 0.25rem; }
+.charity-item p { font-size: 0.8rem; color: var(--muted); }
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.pct-slider input {
+  width: 100%;
+  height: 6px;
+  background: var(--card-border);
+  border-radius: 99px;
+  appearance: none;
+  margin: 1rem 0;
+}
+
+.pct-slider input::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  background: var(--primary);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.auth-footer a { color: var(--primary); font-weight: 600; }
+
+@media (max-width: 768px) {
+  .signup-container { flex-direction: column; }
+  .signup-sidebar { width: 100%; padding: 2rem; border-right: none; border-bottom: 1px solid var(--card-border); }
+  .logo-small { margin-bottom: 2rem; }
+  .step-indicator { flex-direction: row; gap: 1rem; overflow-x: auto; }
+  .step-item span { display: none; }
+  .signup-content { padding: 2rem; }
+}

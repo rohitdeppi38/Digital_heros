@@ -1,0 +1,129 @@
+.score-entry-card {
+  padding: 2rem;
+  width: 100%;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.header-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.header-info h3 {
+  font-size: 1.25rem;
+  color: white;
+  font-weight: 700;
+}
+
+.badge {
+  font-size: 0.75rem;
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--primary);
+  padding: 0.25rem 0.6rem;
+  border-radius: 99px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.score-form {
+  display: grid;
+  grid-template-columns: 1.5fr 1.5fr 1fr;
+  gap: 1.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input-group label {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.input-group input {
+  background: rgba(24, 24, 27, 0.8);
+  border: 1px solid var(--card-border);
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  color: white;
+  font-family: inherit;
+}
+
+.add-btn {
+  align-items: center;
+  margin-top: 1.25rem;
+  padding: 0.6rem 1.25rem;
+  gap: 0.5rem;
+}
+
+.score-list-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 1rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.score-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  position: relative;
+}
+
+.score-row:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.score-date {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--foreground);
+}
+
+.score-val {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: white;
+}
+
+.score-status {
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.latest { color: var(--primary); font-weight: 800; }
+.verified { color: var(--muted); opacity: 0.8; }
+
+.footer-note {
+  margin-top: 2rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-align: center;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .score-form {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
